@@ -1,0 +1,6 @@
+{
+  "name": "human-voice",
+  "version": "1.0.0",
+  "description": "Write articles that sound like a person wrote them. Bans AI clichés (words, phrases, sentence shapes, punctuation), blocks repeated sentence structures within a 40-sentence window, and learns a reusable voice profile from your own writing.",
+  "keywords": ["writing", "voice", "style", "articles", "humanize", "editing"]
+}

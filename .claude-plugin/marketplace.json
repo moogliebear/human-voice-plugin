@@ -1,0 +1,16 @@
+{
+  "name": "human-voice-marketplace",
+  "owner": {
+    "name": "Human Voice"
+  },
+  "metadata": {
+    "description": "Plugins for writing that sounds like a person, and like you."
+  },
+  "plugins": [
+    {
+      "name": "human-voice",
+      "source": "./plugins/human-voice",
+      "description": "Write articles that sound like a person wrote them: no AI clich\u00e9s, no repeated sentence structures, and a voice profile learned from your own writing."
+    }
+  ]
+}
